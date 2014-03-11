@@ -1,3 +1,5 @@
+Namespace: [Win32](https://github.com/charonn0/WinLib/wiki/Win32-Module).AdvApi32
+
 ##External Methods
     Protected Declare Function AbortSystemShutdown Lib "AdvApi32" Alias "AbortSystemShutdownW" (MachineName As WString) As Boolean
     Protected Declare Function AdjustTokenPrivileges Lib "AdvApi32" (tHandle As Integer, disableAllPrivs As Boolean, newState As Ptr, buffLength As Integer, prevPrivs As Ptr, ByRef retLen As Integer) As Boolean
