@@ -1,4 +1,4 @@
-Namespace: [Win32](https://github.com/charonn0/WinLib/wiki/Win32).AviCap32
+Namespace: [Win32](https://github.com/charonn0/WinLib/wiki/Win32-Module).AviCap32
 
 ##External Methods
     Protected Soft Declare Function capCreateCaptureWindow Lib "Avicap32" Alias "capCreateCaptureWindowW" (WindowName As WString, Style As Integer, X As Integer, Y As Integer, Width As Integer, Height As Integer, Parent As Integer, ID As Integer) As Integer
