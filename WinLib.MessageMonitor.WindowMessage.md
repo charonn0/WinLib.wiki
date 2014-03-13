@@ -4,17 +4,15 @@
     Event Function WindowMessage(HWND As WindowRef, Message As Integer, WParam As Ptr, LParam As Ptr) As Boolean
 
 ##Parameters
-####HWND As Integer
-A handle to the window
-####Message As Integer
-The Window Message ID. Either a system constant or registered window message.
-####WParam As Ptr
-Varies depending on the specific `Message` ID number; may be `Nil`.
-####LParam As Ptr
-Varies depending on the specific `Message` ID number; may be `Nil`.
+|Name|Type|Comment|
+|----|----|-------|
+|HWND|Integer|A handle to the window|
+|Message|Integer|The Window Message ID. Either a system constant or registered window message.|
+|WParam|Ptr|Varies depending on the specific `Message` ID number; may be `Nil`.|
+|LParam|Ptr|Varies depending on the specific `Message` ID number; may be `Nil`.|
 
 ##Return Value
-Return `True` if you handled the message and neither Windows nor RB should attempt default processing.
+Return `True` if you handled the message and neither Windows nor the runtime should attempt default processing.
 
 ##Notes
 This event is raised by the [WndProc](https://github.com/charonn0/WinLib/wiki/WinLib.MessageMonitor.WndProc) method. 
