@@ -3,8 +3,13 @@
 ##Method Signature
     Protected Function FormatError(ErrorNumber As Integer) As String
 
-##Notes
-Returns the system error message associated with the Win32 error number.
+##Parameters
+|Name|Type|Comment|
+|----|----|-------|
+|ErrorNumber|Integer|A Win32 error number|
+
+##Return value
+A string containing the system message for the Win32 error number.
 
 ##See also
 * [WinLib.GetLastError](https://github.com/charonn0/WinLib/wiki/WinLib.GetLastError)
