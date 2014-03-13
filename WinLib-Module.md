@@ -6,6 +6,10 @@ Contains classes, methods, etc. which make use of the Win32 API via the [Win32 m
 * [Win32Exception](https://github.com/charonn0/WinLib/wiki/WinLib.Win32Exception)
 
 ## Modules
+* [Console](https://github.com/charonn0/WinLib/wiki/WinLib.Console)
+* [Crypto](https://github.com/charonn0/WinLib/wiki/WinLib.Crypto)
+* [GUI](https://github.com/charonn0/WinLib/wiki/WinLib.GUI)
+* [Utils](https://github.com/charonn0/WinLib/wiki/WinLib.Utils)
 
 ##Properties
 
