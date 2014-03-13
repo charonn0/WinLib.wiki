@@ -1,7 +1,7 @@
 # [WinLib](https://github.com/charonn0/WinLib/wiki/WinLib-Module).MessageMonitor
 
 ##Class Declaration
-    Class WinLib.MessageMonitor
+    Class MessageMonitor
 
 ##Notes
 This class allows RB applications to capture Window Messages sent by the system to a window or control.
