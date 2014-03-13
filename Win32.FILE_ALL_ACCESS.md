@@ -1,4 +1,4 @@
-#[Win32](https://github.com/charonn0/WinLib/wiki/Win32).FILE_ALL_ACCESS
+#[Win32](https://github.com/charonn0/WinLib/wiki/Win32-Module).FILE_ALL_ACCESS
 
 ##Method Signature
     Function FILE_ALL_ACCESS() As Integer
