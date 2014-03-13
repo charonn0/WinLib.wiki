@@ -19,8 +19,18 @@ Each instance can handle any number of message types, but can only have one owni
 Avoid performing any lengthy actions directly in the `WindowMessage` event. Otherwise Windows (the OS) may report that the application is "Not Responding."
 
 ##Event Definitions
+* [WindowMessage](https://github.com/charonn0/WinLib/wiki/WinLib.MessageMonitor.WindowMessage)
 
 ##Methods
+* [AddMessageFilter](https://github.com/charonn0/WinLib/wiki/WinLib.MessageMonitor.AddMessageFilter)
+* [Close](https://github.com/charonn0/WinLib/wiki/WinLib.MessageMonitor.Close)
+* [Constructor](https://github.com/charonn0/WinLib/wiki/WinLib.MessageMonitor.Constructor)
+* [Destructor](https://github.com/charonn0/WinLib/wiki/WinLib.MessageMonitor.Destructor)
+* [Handle](https://github.com/charonn0/WinLib/wiki/WinLib.MessageMonitor.Handle)
+* [LastError](https://github.com/charonn0/WinLib/wiki/WinLib.MessageMonitor.LastError)
+* [RemoveMessageFilter](https://github.com/charonn0/WinLib/wiki/WinLib.MessageMonitor.RemoveMessageFilter)
+* [Reparent](https://github.com/charonn0/WinLib/wiki/WinLib.MessageMonitor.Reparent)
+* [WndProc](https://github.com/charonn0/WinLib/wiki/WinLib.MessageMonitor.WndProc)
 
 ##Properties
 
