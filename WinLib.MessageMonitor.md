@@ -6,7 +6,7 @@
 ##Notes
 This class allows RB applications to capture Window Messages sent by the system to a window or control.
 Window Messages are used to inform applications of user actions, events, and other useful things. For example
-the `WM_PAINT` message tells a window to repaint itself and `WM_HOTKEY` indicates that a global hotkey combo was pressed. See the [HotKeyMonitor](https://github.com/charonn0/WinLib/wiki/WinLib.HotKeyMonitor) class for using Hotkeys.
+the `WM_PAINT` message tells a window to repaint itself and `WM_HOTKEY` indicates that a global hotkey combo was pressed. See the [HotKeyMonitor](https://github.com/charonn0/WinLib/wiki/WinLib.HotKeyMonitor) class for using Hotkeys. For more information, refer to the [Window Message documentation on MSDN](http://msdn.microsoft.com/en-us/library/windows/desktop/ff381405%28v=vs.85%29.aspx).
 
 By default, all window messages are immediately passed on to the RB framework for normal processing. Use the 
 [AddMessageFilter](https://github.com/charonn0/WinLib/wiki/WinLib.MessageMonitor.AddMessageFilter) method to specify which window messages you would like to receive. Return `True` from the [WindowMessage event](https://github.com/charonn0/WinLib/wiki/WinLib.MessageMonitor.WindowMessage) to prevent the message from being passed on to the framework.
@@ -16,12 +16,8 @@ Each `MessageMonitor` instance must belong to a window or a control. If no windo
 
 Each instance can handle any number of message types, but can only have one owning window/control.
 
-See: http://msdn.microsoft.com/en-us/library/windows/desktop/ff381405%28v=vs.85%29.aspx
+Avoid performing any lengthy actions directly in the `WindowMessage` event. Otherwise Windows (the OS) may report that the application is "Not Responding."
 
-
-CAUTION:
-Avoid performing any lengthy actions directly in the WindowMessage event. Otherwise Windows may report that
-the application is "Not Responding."
 ##Event Definitions
 
 ##Methods
