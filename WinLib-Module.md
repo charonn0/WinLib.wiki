@@ -12,6 +12,7 @@ Contains classes, methods, etc. which make use of the Win32 API via the [Win32 m
 * [Utils](https://github.com/charonn0/WinLib/wiki/WinLib.Utils)
 
 ##Properties
+* [CurrentDirectory](https://github.com/charonn0/WinLib/wiki/WinLib.CurrentDirectory)
 
 ##Class Interfaces
 
