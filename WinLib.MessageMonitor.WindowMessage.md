@@ -3,12 +3,23 @@
 ##Event Signature
     Event Function WindowMessage(HWND As WindowRef, Message As Integer, WParam As Ptr, LParam As Ptr) As Boolean
 
+##Parameters
+####HWND As Integer
+A handle to the window
+####Message As Integer
+The Window Message ID. Either a system constant or registered window message.
+####WParam As Ptr
+Varies depending on the specific `Message` ID number; may be `Nil`.
+####LParam As Ptr
+Varies depending on the specific `Message` ID number; may be `Nil`.
+
+##Return Value
+Return `True` if you handled the message and neither Windows nor RB should attempt default processing.
+
 ##Notes
 This event is raised by the [WndProc](https://github.com/charonn0/WinLib/wiki/WinLib.MessageMonitor.WndProc) method. 
 
 Raised for every window message matching any message ID added to the filter using [AddMessageFilter](https://github.com/charonn0/WinLib/wiki/WinLib.MessageMonitor.AddMessageFilter) and not subsequently removed with [RemoveMessageFilter](https://github.com/charonn0/WinLib/wiki/WinLib.MessageMonitor.RemoveMessageFilter)
-
-The values of `WParam` and `LParam` vary depending on the specific `Message` ID number and even may be `Nil`. `HWND` is a handle to the parent window.
 
 ##See also
 * [WndProc](https://github.com/charonn0/WinLib/wiki/WinLib.MessageMonitor.WndProc)
