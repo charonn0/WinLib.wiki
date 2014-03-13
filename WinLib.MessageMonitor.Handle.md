@@ -4,4 +4,4 @@
     Function Handle() Integer
 
 ##Return value
-Returns the handle (HWND) for the instance.
+Returns the handle (HWND) for the parent window.
