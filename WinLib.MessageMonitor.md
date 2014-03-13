@@ -33,7 +33,14 @@ Avoid performing any lengthy actions directly in the `WindowMessage` event. Othe
 * [WndProc](https://github.com/charonn0/WinLib/wiki/WinLib.MessageMonitor.WndProc)
 
 ##Properties
+* [MessageFilter](https://github.com/charonn0/WinLib/wiki/WinLib.MessageMonitor.MessageFilter)
 
 ##Shared Properties
+* [mWndProcs](https://github.com/charonn0/WinLib/wiki/WinLib.MessageMonitor.mWndProcs)
+* [Subclasses()](https://github.com/charonn0/WinLib/wiki/WinLib.MessageMonitor.Subclasses)
+* [WndProcs](https://github.com/charonn0/WinLib/wiki/WinLib.MessageMonitor.WndProcs)
 
 ##Shared Methods
+* [DefWindowProc](https://github.com/charonn0/WinLib/wiki/WinLib.MessageMonitor.DefWindowProc)
+* [Subclass](https://github.com/charonn0/WinLib/wiki/WinLib.MessageMonitor.Subclass)
+* [UnSubclass](https://github.com/charonn0/WinLib/wiki/WinLib.MessageMonitor.UnSubclass)
