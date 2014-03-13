@@ -4,7 +4,7 @@
     Protected Function ScreenToClient(ScreenPoint As Realbasic.Point, HWND As Integer) As REALbasic.Point
 
 ##Notes
-Converts the coordinates of `ScreenPoint` into client-area coordinates.`HWND` is a handle to a window or control.
+Converts the screen coordinates of `ScreenPoint` into client-area coordinates.`HWND` is a handle to a window or control.
 
 ##See also
 * [ScreenToClient function on MSDN](http://msdn.microsoft.com/en-us/library/windows/desktop/dd162952%28v=vs.85%29.aspx)
