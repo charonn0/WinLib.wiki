@@ -6,3 +6,6 @@
 
 ##Notes
 Gets and sets the high-order bits of the passed `Int64`.
+
+##See also
+* [LowBits](https://github.com/charonn0/WinLib/wiki/Win32.LowBits)
