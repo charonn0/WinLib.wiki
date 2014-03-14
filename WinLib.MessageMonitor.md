@@ -2,6 +2,7 @@
 
 ##Class Declaration
     Class MessageMonitor
+    Implements WinLib.Win32Object
 
 ##Notes
 This class allows RB applications to capture Window Messages sent by the system to a window or control.
@@ -17,6 +18,8 @@ Each `MessageMonitor` instance must belong to a window or a control. If no windo
 Each instance can handle any number of message types, but can only have one owning window/control.
 
 Avoid performing any lengthy actions directly in the `WindowMessage` event. Otherwise Windows (the OS) may report that the application is "Not Responding."
+
+This class implements the [Win32Object](https://github.com/charonn0/WinLib/wiki/WinLib) interface.
 
 ##Event Definitions
 * [WindowMessage](https://github.com/charonn0/WinLib/wiki/WinLib.MessageMonitor.WindowMessage)
