@@ -4,7 +4,7 @@
     Protected Function OSVersion() As OSVERSIONINFOEX
 
 ##Return value
-An OSVERSIONINFOEX structure.
+An `OSVERSIONINFOEX` structure.
 
 ##See also
 * [KernelVersion](https://github.com/charonn0/WinLib/wiki/WinLib.Utils.KernelVersion) method
