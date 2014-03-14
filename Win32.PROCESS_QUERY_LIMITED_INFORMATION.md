@@ -5,7 +5,7 @@
 
 ##Return value
 |OS|Value|Comment|
-|----------------|
+|--|-----|-------|
 |2000, XP, 2003|`&h400`|Same as PROCESS_QUERY_INFORMATION| |
 |Vista, 7, 8, 8.1|`&h1000`|The actual value of `PROCESS_QUERY_LIMITED_INFORMATION`|
 
