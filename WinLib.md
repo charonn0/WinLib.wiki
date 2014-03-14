@@ -8,7 +8,7 @@
 
 Implementers MUST store the value of `Win32.Kernel32.GetLastError` after every Win32 call, and return the stored error number from `Win32Object.LastError`.
 
-Implementers should consider `Win32Object.Close` to invalidate all references to the object and release all associated resources. Implementers need not guarantee that all references will be CLEARED, only that all references are invalid as far as Windows is concerned. `Win32Object.Close` MUST NOT raise exceptions; it may set the object's last error (`0`=success/superfluous; or a Win32 error number).
+Implementations of `Win32Object.Close` should invalidate all references to the object and release all associated resources. `Win32Object.Close` MUST NOT raise exceptions; it may set the object's last error (`0`=success/superfluous; or a Win32 error number).
 
 ##Methods
 Classes that implement this interface must posses the following methods:
