@@ -4,7 +4,7 @@
     Global Class UUID
 
 ##Notes
-This class represents a UUID. Call the `NewUUID` shared method to generate a new UUID. Use the `FromString` shared method to convert a UUID string into a UUID object.
+This class represents a UUID. Call the [NewUUID](https://github.com/charonn0/WinLib/wiki/WinLib.UUID.NewUUID) shared method to generate a new UUID. Use the [FromString](https://github.com/charonn0/WinLib/wiki/WinLib.UUID.FromString) shared method to convert a UUID string into a UUID object.
 
 Instances of UUID can be [compared](https://github.com/charonn0/WinLib/wiki/WinLib.UUID.Operator_Compare) for equality, and [converted](https://github.com/charonn0/WinLib/wiki/WinLib.UUID.Operator_Convert) into strings. Use the `Copy` method to copy a UUID.
 
