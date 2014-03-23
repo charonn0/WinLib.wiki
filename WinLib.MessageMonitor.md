@@ -19,7 +19,7 @@ Each instance can handle any number of message types, but can only have one owni
 
 Avoid performing any lengthy actions directly in the `WindowMessage` event. Otherwise Windows (the OS) may report that the application is "Not Responding."
 
-This class implements the [Win32Object](https://github.com/charonn0/WinLib/wiki/WinLib) interface.
+This class implements the [Win32Object](https://github.com/charonn0/WinLib/wiki/WinLib.Win32Object) interface.
 
 ##Event Definitions
 * [WindowMessage](https://github.com/charonn0/WinLib/wiki/WinLib.MessageMonitor.WindowMessage)
