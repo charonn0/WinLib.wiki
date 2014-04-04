@@ -14,7 +14,7 @@ The reason string for the block, if any.
 ##Notes
 Returns the reason for the block owned by `OwnerWindow` or an empty string.
 
-`OwnerWindow` identifies the block, and there may be more than one block active at any given moment. If you do not pass a window then your application's frontmost window will be used (AKA `Window(0)`. 
+`OwnerWindow` identifies the block, and there may be more than one block active at any given moment. If you do not pass a window then your application's frontmost window will be used (AKA `Window(0)`.)
 
 ##See also
 * [WinLib.Utils.ShutdownInitiate](https://github.com/charonn0/WinLib/wiki/WinLib.Utils.ShutdownInitiate)
