@@ -16,7 +16,7 @@ Returns 0 on success, or a Win32 error number.
 ##Notes
 Shuts down, reboots, or logs off the computer. Returns `0` on success, or a Win32 error code on error.
 
-`Reason` may be any of major and minor reason code specified on MSDN combined using a bitwise `Or` operation.
+`Reason` may be any of [major and minor reason code specified on MSDN](http://msdn.microsoft.com/en-us/library/windows/desktop/aa376885%28v=vs.85%29.aspx) combined using a bitwise `Or` operation.
 
 If `ForceIfHung` is `True` then Windows forces processes to terminate if they do not respond to end-of-session messages within a timeout interval.
 
