@@ -6,11 +6,11 @@
 ##Parameters
 |Name|Type|Comment|
 |----|----|-------|
-|Message|`string`|The human-readable reason for shutting down (Optional)|
-|Reboot|`Boolean`|If `True`, reboot instead of shutting down|
-|TimeOut|`Integer`|The length of time, in seconds, to wait before shutting down|
-|ForceQuit|`Boolean`|If `True`, unresponsive processes are killed|
-|Reason|`Integer`|The major and minor shutdown reason code (optional)|
+|Message|`String`|The human-readable reason for shutting down (Optional)|
+|Reboot|`Boolean`|If `True`, reboot instead of shutting down (Optional)|
+|TimeOut|`Integer`|The length of time, in seconds, to wait before shutting down (Optional)|
+|ForceQuit|`Boolean`|If `True`, unresponsive processes are killed (Optional)|
+|Reason|`Integer`|The major and minor shutdown reason code (Optional)|
 
 ##Return value
 Returns `True` on success.
