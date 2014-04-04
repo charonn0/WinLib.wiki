@@ -7,7 +7,7 @@
 Returns `True` if the current user is a member of the Administrators group.
 
 ##Notes
-Not available in Windows 7 or newer.
+An administrative user does not necessarily currently posses elevated privileges.
 
 ##See also
 * [IsUserAnAdmin function on MSDN](http://msdn.microsoft.com/en-us/library/windows/desktop/bb776463%28v=vs.85%29.aspx)
