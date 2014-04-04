@@ -6,7 +6,7 @@
 ##Parameters
 |Name|Type|Comment|
 |----|----|-------|
-|PrivilegeName|`String`|A security token constant|
+|PrivilegeName|`String`|A privilege name constant|
 |Enabled|`Boolean`|Enable or disable the privilege|
 
 ##Return value
