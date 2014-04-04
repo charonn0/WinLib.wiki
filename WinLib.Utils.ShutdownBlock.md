@@ -17,7 +17,6 @@ Blocks system shutdown for the specified reason. The user may override a block. 
 ##See also
 * [WinLib.Utils.ShutdownInitiate](https://github.com/charonn0/WinLib/wiki/WinLib.Utils.ShutdownInitiate)
 * [WinLib.Utils.ShutdownAbort](https://github.com/charonn0/WinLib/wiki/WinLib.Utils.ShutdownAbort)
-* [WinLib.Utils.ShutdownBlock](https://github.com/charonn0/WinLib/wiki/WinLib.Utils.ShutdownBlock)
 * [WinLib.Utils.ShutdownUnblock](https://github.com/charonn0/WinLib/wiki/WinLib.Utils.ShutdownUnblock)
 * [WinLib.Utils.ShutdownBlockQuery](https://github.com/charonn0/WinLib/wiki/WinLib.Utils.ShutdownBlockQuery)
 * [ShutdownBlockReasonCreate function on MSDN](http://msdn.microsoft.com/en-us/library/windows/desktop/aa376877%28v=vs.85%29.aspx)/aa376874%28v=vs.85%29.aspx)
