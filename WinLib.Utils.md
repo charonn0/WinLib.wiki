@@ -1,0 +1,20 @@
+Contains utility methods.
+
+## Methods
+* [Compress](https://github.com/charonn0/WinLib/wiki/WinLib.Utils.Compress)
+* [CurrentProcessID](https://github.com/charonn0/WinLib/wiki/WinLib.Utils.CurrentProcessID)
+* [Decompress](https://github.com/charonn0/WinLib/wiki/WinLib.Utils.Decompress)
+* [ExitWindows](https://github.com/charonn0/WinLib/wiki/WinLib.Utils.ExitWindows)
+* [GetSystemMetric](https://github.com/charonn0/WinLib/wiki/WinLib.Utils.GetSystemMetric)
+* [IsAdministrator](https://github.com/charonn0/WinLib/wiki/WinLib.Utils.IsAdministrator)
+* [KernelVersion](https://github.com/charonn0/WinLib/wiki/WinLib.Utils.KernelVersion)
+* [LockWorkstation](https://github.com/charonn0/WinLib/wiki/WinLib.Utils.LockWorkstation)
+* [SetPrivilege](https://github.com/charonn0/WinLib/wiki/WinLib.Utils.SetPrivilege)
+* [ShutdownAbort](https://github.com/charonn0/WinLib/wiki/WinLib.Utils.ShutdownAbort)
+* [ShutdownBlock](https://github.com/charonn0/WinLib/wiki/WinLib.Utils.ShutdownBlock)
+* [ShutdownBlockQuery](https://github.com/charonn0/WinLib/wiki/WinLib.Utils.ShutdownBlockQuery)
+* [ShutdownInitiate](https://github.com/charonn0/WinLib/wiki/WinLib.Utils.ShutdownInitiate)
+* [ShutdownUnblock](https://github.com/charonn0/WinLib/wiki/WinLib.Utils.ShutdownUnblock)
+* [Tokenize](https://github.com/charonn0/WinLib/wiki/WinLib.Utils.Tokenize)
+* [UserName](https://github.com/charonn0/WinLib/wiki/WinLib.Utils.UserName)
+* [UUID](https://github.com/charonn0/WinLib/wiki/WinLib.Utils.UUID)
