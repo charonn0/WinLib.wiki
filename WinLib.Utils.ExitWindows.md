@@ -14,11 +14,19 @@
 Returns 0 on success, or a Win32 error number.
 
 ##Notes
-Calls the `ExitWindowsEx` Win32 function. 
-
-`Mode` may be any of the exit modes supported by the `ExitWindowsEx` function; refer to MSDN for details. The `EWX_LOGOFF`, `EWX_REBOOT`, and `EWX_SHUTDOWN` constants are supported by all Windows versions.
+Shuts down, reboots, or logs off the computer. Returns `0` on success, or a Win32 error code on error.
 
 `Reason` may be any of major and minor reason code specified on MSDN combined using a bitwise `Or` operation.
+
+If `ForceIfHung` is `True` then Windows forces processes to terminate if they do not respond to end-of-session messages within a timeout interval.
+
+`Mode` can be one of the following constants:
+* EWX_LOGOFF  (all Windows versions)
+* EWX_REBOOT  (all Windows versions)
+* EWX_SHUTDOWN  (all Windows versions)
+* EWX_HYBRID_SHUTDOWN
+* EWX_POWEROFF
+* EWX_RESTARTAPPS
 
 ##See also
 * [WinLib.Utils.ShutdownInitiate](https://github.com/charonn0/WinLib/wiki/WinLib.Utils.ShutdownInitiate)
