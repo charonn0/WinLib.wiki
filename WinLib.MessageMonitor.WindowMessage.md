@@ -6,7 +6,7 @@
 ##Parameters
 |Name|Type|Comment|
 |----|----|-------|
-|HWND|Integer|A handle to the window|
+|HWND|`[WindowRef](https://github.com/charonn0/WinLib/wiki/WinLib.WindowRef)|A reference to the receiving window|
 |Message|Integer|The Window Message ID. Either a system constant or registered window message.|
 |WParam|Ptr|Varies depending on the specific `Message` ID number; may be `Nil`.|
 |LParam|Ptr|Varies depending on the specific `Message` ID number; may be `Nil`.|
