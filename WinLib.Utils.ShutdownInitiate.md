@@ -16,7 +16,7 @@
 Returns `True` on success.
 
 ##Notes
-Shuts down, reboots, or logs off the computer with extended options. Returns `0` on success, or a Win32 error code on error.
+Shuts down, reboots, or logs off the computer with extended options. 
 
 ##See also
 * [WinLib.Utils.ExitWindows](https://github.com/charonn0/WinLib/wiki/WinLib.Utils.ExitWindows)
