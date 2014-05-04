@@ -1,4 +1,4 @@
-#[WinLib](https://github.com/charonn0/WinLib/wiki/WinLib-Module).FormatError
+#[WinLib](https://github.com/charonn0/WinLib/wiki/WinLib-Module).GetLastError
 
 ##Method Signature
     Protected Function GetLastError() As Integer
