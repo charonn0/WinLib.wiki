@@ -4,7 +4,7 @@
     Function Operator_Convert() As String
 
 ##Return value
-Returns the string representation of the UUID.
+[Overloads the conversion operator](http://docs.xojo.com/index.php/Operator_Convert) (`=`) and returns the string representation of the UUID.
 
     Dim guid As UUID = UUID.NewUUID
     Dim s As String = guid ' convert
