@@ -8,3 +8,6 @@ Returns the string representation of the UUID.
 
     Dim guid As UUID = UUID.NewUUID
     Dim s As String = guid ' convert
+
+##See also
+* [`UuidToString` function on MSDN](http://msdn.microsoft.com/en-us/library/windows/desktop/aa379352%28v=vs.85%29.aspx)
