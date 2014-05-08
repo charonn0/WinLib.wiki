@@ -10,7 +10,7 @@
 |KeyString|`String`|A representation of the key combo (e.g. `"Control+Alt+A"`)|
 
 ##Return Value
-Return `True` if you handled the hotkey and neither Windows nor the runtime should attempt default processing.
+Return 0 to continue the transfer, or non-zero to abort.
 
 ##Notes
 Raised when a hotkey combo is pressed.
