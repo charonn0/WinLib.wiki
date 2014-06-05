@@ -3,7 +3,6 @@ Contains classes, methods, etc. which make use of the Win32 API via the [Win32 m
 ## Methods
 * [FormatError](https://github.com/charonn0/WinLib/wiki/WinLib.FormatError)
 * [GetLastError](https://github.com/charonn0/WinLib/wiki/WinLib.GetLastError)
-* [SetLastError](https://github.com/charonn0/WinLib/wiki/WinLib.SetLastError)
 * [Win32Exception](https://github.com/charonn0/WinLib/wiki/WinLib.Win32Exception)
 
 ## Modules
