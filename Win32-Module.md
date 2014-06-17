@@ -26,6 +26,7 @@ Inner modules of Win32 contain external methods organized by DLL.
 * [Connect](https://github.com/charonn0/WinLib/wiki/Win32.Connect)
 * [DNSAPI](https://github.com/charonn0/WinLib/wiki/Win32.DNSAPI)
 * [Dwmapi](https://github.com/charonn0/WinLib/wiki/Win32.Dwmapi)
+* [Kernel32](https://github.com/charonn0/WinLib/wiki/Win32.Kernel32)
 * [GDI32](https://github.com/charonn0/WinLib/wiki/Win32.GDI32)
 * [ICMP](https://github.com/charonn0/WinLib/wiki/Win32.ICMP)
 * [PowrProf](https://github.com/charonn0/WinLib/wiki/Win32.PowrProf)
