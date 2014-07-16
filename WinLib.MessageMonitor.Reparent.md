@@ -1,8 +1,9 @@
-#[WinLib](https://github.com/charonn0/WinLib/wiki/WinLib-Module).[MessageMonitor](https://github.com/charonn0/WinLib/wiki/WinLib.MessageMonitor).Reparent
+#[WinLib](https://github.com/charonn0/WinLib/wiki/WinLib).[MessageMonitor](https://github.com/charonn0/WinLib/wiki/WinLib.MessageMonitor).Reparent
 
 ##Method Signature
+```vbnet
     Protected Sub Reparent(NewParentWindow As WindowRef)
-
+```vbnet
 ##Parameters
 |Name|Type|Comment|
 |----|----|-------|
