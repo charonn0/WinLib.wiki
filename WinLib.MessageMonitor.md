@@ -1,4 +1,4 @@
-# [WinLib](https://github.com/charonn0/WinLib/wiki/WinLib-Module).MessageMonitor
+# [WinLib](https://github.com/charonn0/WinLib/wiki/WinLib).MessageMonitor
 
 ##Class Declaration
 ```vbnet
