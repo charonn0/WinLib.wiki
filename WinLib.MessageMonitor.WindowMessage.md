@@ -1,8 +1,9 @@
 #[WinLib](https://github.com/charonn0/WinLib/wiki/WinLib-Module).[MessageMonitor](https://github.com/charonn0/WinLib/wiki/WinLib.MessageMonitor).WindowMessage
 
 ##Event Signature
+```vbnet
     Event Function WindowMessage(HWND As WindowRef, Message As Integer, WParam As Ptr, LParam As Ptr) As Boolean
-
+```
 ##Parameters
 |Name|Type|Comment|
 |----|----|-------|
