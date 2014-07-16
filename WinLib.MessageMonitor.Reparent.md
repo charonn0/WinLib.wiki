@@ -3,7 +3,7 @@
 ##Method Signature
 ```vbnet
     Protected Sub Reparent(NewParentWindow As WindowRef)
-```vbnet
+```
 ##Parameters
 |Name|Type|Comment|
 |----|----|-------|
