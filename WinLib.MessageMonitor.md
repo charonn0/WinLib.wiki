@@ -40,8 +40,6 @@ This class implements the [Win32Object](https://github.com/charonn0/WinLib/wiki/
 * [MessageFilter](https://github.com/charonn0/WinLib/wiki/WinLib.MessageMonitor.MessageFilter)
 
 ##Shared Properties
-* [mWndProcs](https://github.com/charonn0/WinLib/wiki/WinLib.MessageMonitor.mWndProcs)
-* [Subclasses()](https://github.com/charonn0/WinLib/wiki/WinLib.MessageMonitor.Subclasses)
 * [WndProcs](https://github.com/charonn0/WinLib/wiki/WinLib.MessageMonitor.WndProcs)
 
 ##Shared Methods
