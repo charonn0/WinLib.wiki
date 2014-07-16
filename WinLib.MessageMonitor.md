@@ -1,9 +1,10 @@
 # [WinLib](https://github.com/charonn0/WinLib/wiki/WinLib-Module).MessageMonitor
 
 ##Class Declaration
+```vbnet
     Class MessageMonitor
     Implements WinLib.Win32Object
-
+```
 ##Notes
 This class allows RB applications to capture Window Messages sent by the system to a window or control.
 Window Messages are used to inform applications of user actions, events, and other useful things. For example
