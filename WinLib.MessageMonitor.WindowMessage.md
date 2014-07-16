@@ -1,4 +1,4 @@
-#[WinLib](https://github.com/charonn0/WinLib/wiki/WinLib-Module).[MessageMonitor](https://github.com/charonn0/WinLib/wiki/WinLib.MessageMonitor).WindowMessage
+#[WinLib](https://github.com/charonn0/WinLib/wiki/WinLib).[MessageMonitor](https://github.com/charonn0/WinLib/wiki/WinLib.MessageMonitor).WindowMessage
 
 ##Event Signature
 ```vbnet
