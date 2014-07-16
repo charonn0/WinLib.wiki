@@ -1,4 +1,4 @@
-# [WinLib](https://github.com/charonn0/WinLib/wiki/WinLib).[MessageMonitor](https://github.com/charonn0/RB-libcURL/wiki/WinLib.MessageMonitor).Constructor
+# [WinLib](https://github.com/charonn0/WinLib/wiki/WinLib).[MessageMonitor](https://github.com/charonn0/WinLib/wiki/WinLib.MessageMonitor).Constructor
 
 ##Method Signatures
 ```vbnet
