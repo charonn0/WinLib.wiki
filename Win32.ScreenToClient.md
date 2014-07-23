@@ -1,8 +1,9 @@
-#[Win32](https://github.com/charonn0/WinLib/wiki/Win32-Module).ScreenToClient
+#[Win32](https://github.com/charonn0/WinLib/wiki/Win32).ScreenToClient
 
 ##Method Signature
+```vbnet
     Protected Function ScreenToClient(ScreenPoint As Realbasic.Point, HWND As Integer) As REALbasic.Point
-
+```
 ##Parameters
 |Name|Type|Comment|
 |----|----|-------|
