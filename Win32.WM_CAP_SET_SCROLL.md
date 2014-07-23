@@ -1,10 +1,11 @@
-#[Win32](https://github.com/charonn0/WinLib/wiki/Win32-Module).WM_CAP_SET_SCROLL
+#[Win32](https://github.com/charonn0/WinLib/wiki/Win32).WM_CAP_SET_SCROLL
 
 ##Method Signature
+```vbnet
     Function WM_CAP_SET_SCROLL() As Integer
-
+```
 ##Notes
-Returns [`WM_USER`](https://github.com/charonn0/WinLib/wiki/Win32-Module#wiki-constants)` + 55`
+Returns [`WM_USER`](https://github.com/charonn0/WinLib/wiki/Win32#wiki-constants)` + 55`
 
 ##See also
 * [ImageDevice class](https://github.com/charonn0/WinLib/wiki/WinLib.ImageDevice)
