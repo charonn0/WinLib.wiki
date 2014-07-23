@@ -1,11 +1,12 @@
-# [WinLib](https://github.com/charonn0/WinLib/wiki/WinLib-Module).HotKeyMonitor
+# [WinLib](https://github.com/charonn0/WinLib/wiki/WinLib).HotKeyMonitor
 
 ##Class Declaration
+```vbnet
     Global Class HotKeyMonitor
     Inherits WinLib.MessageMonitor
-
+```
 ##Notes
-Inherits [WinLib](https://github.com/charonn0/WinLib/wiki/WinLib-Module).[MessageMonitor](https://github.com/charonn0/WinLib/wiki/WinLib.MessageMonitor)
+Inherits [WinLib](https://github.com/charonn0/WinLib/wiki/WinLib).[MessageMonitor](https://github.com/charonn0/WinLib/wiki/WinLib.MessageMonitor)
 
 This class allows you to detect specified keyboard shortcuts no matter what application has keyboard input.
 
