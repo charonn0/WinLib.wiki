@@ -1,10 +1,11 @@
-#[Win32](https://github.com/charonn0/WinLib/wiki/Win32-Module).WM_CAP_EDIT_COPY
+#[Win32](https://github.com/charonn0/WinLib/wiki/Win32).WM_CAP_EDIT_COPY
 
 ##Method Signature
+```vbnet
     Function WM_CAP_EDIT_COPY() As Integer
-
+```
 ##Notes
-Returns [`WM_USER`](https://github.com/charonn0/WinLib/wiki/Win32-Module#wiki-constants)` + 30`
+Returns [`WM_USER`](https://github.com/charonn0/WinLib/wiki/Win32#wiki-constants)` + 30`
 
 ##See also
 * [ImageDevice class](https://github.com/charonn0/WinLib/wiki/WinLib.ImageDevice)
