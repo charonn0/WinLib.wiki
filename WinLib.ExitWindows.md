@@ -1,4 +1,4 @@
-#[WinLib](https://github.com/charonn0/WinLib/wiki/WinLib-Module).[Utils](https://github.com/charonn0/WinLib/wiki/WinLib.Utils).ExitWindows
+#[WinLib](https://github.com/charonn0/WinLib/wiki/WinLib).ExitWindows
 
 ##Method Signature
     Protected Function ExitWindows(Mode As Integer, Reason As Integer, ForceIfHung As Boolean) As Integer
