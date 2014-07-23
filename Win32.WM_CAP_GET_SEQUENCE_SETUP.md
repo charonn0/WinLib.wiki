@@ -1,10 +1,11 @@
-#[Win32](https://github.com/charonn0/WinLib/wiki/Win32-Module).WM_CAP_GET_SEQUENCE_SETUP
+#[Win32](https://github.com/charonn0/WinLib/wiki/Win32).WM_CAP_GET_SEQUENCE_SETUP
 
 ##Method Signature
+```vbnet
     Function WM_CAP_GET_SEQUENCE_SETUP() As Integer
-
+```
 ##Notes
-Returns [`WM_USER`](https://github.com/charonn0/WinLib/wiki/Win32-Module#wiki-constants)` + 65`
+Returns [`WM_USER`](https://github.com/charonn0/WinLib/wiki/Win32#wiki-constants)` + 65`
 
 ##See also
 * [ImageDevice class](https://github.com/charonn0/WinLib/wiki/WinLib.ImageDevice)
