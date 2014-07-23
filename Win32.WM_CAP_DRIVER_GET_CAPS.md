@@ -1,10 +1,11 @@
-#[Win32](https://github.com/charonn0/WinLib/wiki/Win32-Module).WM_CAP_DRIVER_GET_CAPS
+#[Win32](https://github.com/charonn0/WinLib/wiki/Win32).WM_CAP_DRIVER_GET_CAPS
 
 ##Method Signature
+```vbnet
     Function WM_CAP_DRIVER_GET_CAPS() As Integer
-
+```
 ##Notes
-Returns [`WM_USER`](https://github.com/charonn0/WinLib/wiki/Win32-Module#wiki-constants)` + 14`
+Returns [`WM_USER`](https://github.com/charonn0/WinLib/wiki/Win32#wiki-constants)` + 14`
 
 ##See also
 * [ImageDevice class](https://github.com/charonn0/WinLib/wiki/WinLib.ImageDevice)
