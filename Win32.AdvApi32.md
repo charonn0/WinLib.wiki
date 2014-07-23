@@ -1,6 +1,7 @@
-Namespace: [Win32](https://github.com/charonn0/WinLib/wiki/Win32-Module).AdvApi32
+[Win32](https://github.com/charonn0/WinLib/wiki/Win32).AdvApi32
 
 ##External Methods
+```vbnet
     Protected Declare Function AbortSystemShutdown Lib "AdvApi32" Alias "AbortSystemShutdownW" (MachineName As WString) As Boolean
     Protected Declare Function AdjustTokenPrivileges Lib "AdvApi32" (tHandle As Integer, disableAllPrivs As Boolean, newState As Ptr, buffLength As Integer, prevPrivs As Ptr, ByRef retLen As Integer) As Boolean
     Protected Declare Function CloseServiceHandle Lib "AdvApi32" (ServiceHandle As Integer) As Boolean
@@ -26,3 +27,4 @@ Namespace: [Win32](https://github.com/charonn0/WinLib/wiki/Win32-Module).AdvApi3
     Protected Declare Function QueryServiceStatus Lib "AdvApi32" (ServiceHandle As Integer, ByRef Status As SERVICE_STATUS) As Boolean
     Protected Declare Function SaferiIsExecutableFileType Lib "AdvApi32" (FilePath As WString, OmitEXE As Boolean) As Boolean
     Protected Declare Function StartService Lib "AdvApi32" Alias "StartServiceW" (ServiceHandle As Integer, NumServiceArgs As Integer, ServiceArguments As Ptr) As Boolean
+```
