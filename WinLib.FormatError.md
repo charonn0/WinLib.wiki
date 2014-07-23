@@ -13,5 +13,5 @@
 A string containing the system message for the Win32 error number.
 
 ##See also
-* [WinLib.GetLastError](https://github.com/charonn0/WinLib/wiki/WinLib.GetLastError)
+* [Win32.LastError](https://github.com/charonn0/WinLib/wiki/Win32.LastError)
 * [FormatMessage function on MSDN](http://msdn.microsoft.com/en-us/library/windows/desktop/ms679351%28v=vs.85%29.aspx)
