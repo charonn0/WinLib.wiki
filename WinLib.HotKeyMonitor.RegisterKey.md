@@ -1,4 +1,4 @@
-# [WinLib](https://github.com/charonn0/WinLib/wiki/WinLib).[HotKeyMonitor](https://github.com/charonn0/WinLib/wiki/WinLib.HotKeyMonitor).Constructor
+# [WinLib](https://github.com/charonn0/WinLib/wiki/WinLib).[HotKeyMonitor](https://github.com/charonn0/WinLib/wiki/WinLib.HotKeyMonitor).RegisterKey
 
 ##Method Signature
 ```vbnet
