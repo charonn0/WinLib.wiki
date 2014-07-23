@@ -1,12 +1,13 @@
-#[Win32](https://github.com/charonn0/WinLib/wiki/Win32-Module).PROCESS_QUERY_LIMITED_INFORMATION
+#[Win32](https://github.com/charonn0/WinLib/wiki/Win32).PROCESS_QUERY_LIMITED_INFORMATION
 
 ##Method Signature
+```vbnet
     Function PROCESS_QUERY_LIMITED_INFORMATION() As Integer
-
+```
 ##Return value
 |OS|Value|Comment|
 |----|----|-------|
-|2000, XP, 2003|`&h400`|Same as [`PROCESS_QUERY_INFORMATION`](https://github.com/charonn0/WinLib/wiki/Win32-Module#wiki-constants)|
+|2000, XP, 2003|`&h400`|Same as [`PROCESS_QUERY_INFORMATION`](https://github.com/charonn0/WinLib/wiki/Win32#wiki-constants)|
 |Vista, 7, 8, 8.1|`&h1000`|The actual value of `PROCESS_QUERY_LIMITED_INFORMATION`|
 
 ##Notes
