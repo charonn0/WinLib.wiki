@@ -1,8 +1,9 @@
 #[WinLib](https://github.com/charonn0/WinLib/wiki/WinLib).ExitWindows
 
 ##Method Signature
-    Protected Function ExitWindows(Mode As Integer, Reason As Integer, ForceIfHung As Boolean) As Integer
-
+```vbnet
+Protected Function ExitWindows(Mode As Integer, Reason As Integer, ForceIfHung As Boolean) As Integer
+```
 ##Parameters
 |Name|Type|Comment|
 |----|----|-------|
