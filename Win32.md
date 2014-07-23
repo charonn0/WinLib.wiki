@@ -5,7 +5,9 @@ Methods in the Win32 module provide only computed constants and helper methods.
 
 * [FILE_ALL_ACCESS](https://github.com/charonn0/WinLib/wiki/Win32.FILE_ALL_ACCESS)
 * [FILE_GENERIC_READ](https://github.com/charonn0/WinLib/wiki/Win32.FILE_GENERIC_READ)
+* [GetSystemMetric](https://github.com/charonn0/WinLib/wiki/WinLib.GetSystemMetric)
 * [HighBits](https://github.com/charonn0/WinLib/wiki/Win32.HighBits)
+* [KernelVersion](https://github.com/charonn0/WinLib/wiki/WinLib.KernelVersion)
 * [LowBits](https://github.com/charonn0/WinLib/wiki/Win32.LowBits)
 * [OSVersion](https://github.com/charonn0/WinLib/wiki/Win32.OSVersion)
 * [PROCESS_QUERY_LIMITED_INFORMATION](https://github.com/charonn0/WinLib/wiki/Win32.PROCESS_QUERY_LIMITED_INFORMATION)
