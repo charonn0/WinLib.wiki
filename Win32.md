@@ -12,6 +12,7 @@ Methods in the Win32 module provide only computed constants and helper methods.
 * [OSVersion](https://github.com/charonn0/WinLib/wiki/Win32.OSVersion)
 * [PROCESS_QUERY_LIMITED_INFORMATION](https://github.com/charonn0/WinLib/wiki/Win32.PROCESS_QUERY_LIMITED_INFORMATION)
 * [ScreenToClient](https://github.com/charonn0/WinLib/wiki/Win32.ScreenToClient)
+* [UserName](https://github.com/charonn0/WinLib/wiki/WinLib.UserName)
 * [WM_CAP_DRIVER_GET_CAPS](https://github.com/charonn0/WinLib/wiki/Win32.WM_CAP_DRIVER_GET_CAPS)
 * [WM_CAP_EDIT_COPY](https://github.com/charonn0/WinLib/wiki/Win32.WM_CAP_EDIT_COPY)
 * [WM_CAP_GET_SEQUENCE_SETUP](https://github.com/charonn0/WinLib/wiki/Win32.WM_CAP_GET_SEQUENCE_SETUP)
