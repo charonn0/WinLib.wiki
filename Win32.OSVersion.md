@@ -1,8 +1,9 @@
-#[Win32](https://github.com/charonn0/WinLib/wiki/Win32-Module).OSVersion
+#[Win32](https://github.com/charonn0/WinLib/wiki/Win32).OSVersion
 
 ##Method Signature
+```vbnet
     Protected Function OSVersion() As OSVERSIONINFOEX
-
+```
 ##Return value
 An `OSVERSIONINFOEX` structure.
 
