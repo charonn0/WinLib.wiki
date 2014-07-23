@@ -1,10 +1,12 @@
-#[WinLib](https://github.com/charonn0/WinLib/wiki/WinLib-Module).GetLastError
+#[Win32](https://github.com/charonn0/WinLib/wiki/Win32).LastError
 
-##Method Signature
-    Protected Function GetLastError() As Integer
-
+##Method Signatures
+```vbnet
+    Protected Function LastError() As Integer
+    Protected Sub LastError(Assigns NewErrorNumber As Integer)
+```
 ##Notes
-Returns the most recent Win32 error code for the application. Equivalent to `Win32.Kernel32.GetLastError`
+Gets and sets the most recent Win32 error code for the application.
 
 ##See also
 * [WinLib.FormatError](https://github.com/charonn0/WinLib/wiki/WinLib.FormatError)
