@@ -31,8 +31,5 @@ If you no longer want to receive notifications for a particular HotKey, pass its
 * [RegisterKey](https://github.com/charonn0/WinLib/wiki/WinLib.HotKeyMonitor.RegisterKey)
 * [UnregisterKey](https://github.com/charonn0/WinLib/wiki/WinLib.HotKeyMonitor.UnregisterKey)
 
-##Properties
-* [KeyIDs()](https://github.com/charonn0/WinLib/wiki/WinLib.ClipboardMonitor.KeyIDs)
-
 ##See also
 * [RegisterHotKey function on MSDN](http://msdn.microsoft.com/en-us/library/windows/desktop/ms646309%28v=vs.85%29.aspx)
