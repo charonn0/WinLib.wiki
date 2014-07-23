@@ -6,4 +6,4 @@
 ```
 
 ##Notes
-Creates a new instance of `HotKeyMonitor`.
+Creates a new instance of `HotKeyMonitor`. This constructor is automatically called if you drop an instance of `HotKeyMonitor` onto a window.
