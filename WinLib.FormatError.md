@@ -1,8 +1,9 @@
 #[WinLib](https://github.com/charonn0/WinLib/wiki/WinLib-Module).FormatError
 
 ##Method Signature
+```vbnet
     Protected Function FormatError(ErrorNumber As Integer) As String
-
+```
 ##Parameters
 |Name|Type|Comment|
 |----|----|-------|
