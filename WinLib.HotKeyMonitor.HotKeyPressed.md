@@ -1,8 +1,9 @@
-#[WinLib](https://github.com/charonn0/WinLib/wiki/WinLib-Module).[MessageMonitor](https://github.com/charonn0/WinLib/wiki/WinLib.HotKeyMonitor).HotKeyPressed
+#[WinLib](https://github.com/charonn0/WinLib/wiki/WinLib).[MessageMonitor](https://github.com/charonn0/WinLib/wiki/WinLib.HotKeyMonitor).HotKeyPressed
 
 ##Event Signature
+```vbnet
     Event Function HotKeyPressed(Identifier As Integer, KeyString As String) As Boolean
-
+```
 ##Parameters
 |Name|Type|Comment|
 |----|----|-------|
