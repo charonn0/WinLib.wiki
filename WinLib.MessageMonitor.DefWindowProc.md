@@ -1,8 +1,9 @@
-#[WinLib](https://github.com/charonn0/WinLib/wiki/WinLib-Module).[MessageMonitor](https://github.com/charonn0/WinLib/wiki/WinLib.MessageMonitor).DefWindowProc
+#[WinLib](https://github.com/charonn0/WinLib/wiki/WinLib).[MessageMonitor](https://github.com/charonn0/WinLib/wiki/WinLib.MessageMonitor).DefWindowProc
 
 ##Method Signature
+```vbnet
     Protected Shared Function DefWindowProc(HWND as Integer, msg as Integer, wParam as Ptr, lParam as Ptr) As Integer
-
+```
 ##Notes
 This method is the window procedure for all instances of `MessageMonitor`. This method is a Win32 callback function that is invoked by the system and should not be called by subclasses.
 
