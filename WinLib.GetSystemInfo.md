@@ -1,4 +1,4 @@
-#[WinLib](https://github.com/charonn0/WinLib/wiki/WinLib).GetSystemInfo
+#[Win32](https://github.com/charonn0/WinLib/wiki/Win32).GetSystemInfo
 
 ##Method Signature
 ```vbnet
