@@ -9,4 +9,4 @@
 The Windows kernel version. 
 
 ##See also
-* [OSVersion] method
+* [OSVersion](https://github.com/charonn0/WinLib/wiki/WinLib.Utils.OSVersion) method
