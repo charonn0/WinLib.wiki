@@ -7,3 +7,6 @@
 
 ##Return value
 The Windows kernel version. 
+
+##See also
+* [OSVersion] method
