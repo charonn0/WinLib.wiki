@@ -3,5 +3,7 @@
 ##Method Signature
 ```vbnet
     Protected Function KernelVersion() As Double
+```
+
 ##Return value
 The Windows kernel version. 
