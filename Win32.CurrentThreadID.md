@@ -1,4 +1,4 @@
-#[WinLib](https://github.com/charonn0/WinLib/wiki/WinLib).CurrentThreadID
+#[Win32](https://github.com/charonn0/WinLib/wiki/Win32).CurrentThreadID
 
 ##Method Signature
 ```vbnet
