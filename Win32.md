@@ -18,4 +18,4 @@ Methods in the Win32 module provide only computed constants and helper methods.
 * [GUI](https://github.com/charonn0/WinLib/wiki/Win32.GUI)
 * [IO](https://github.com/charonn0/WinLib/wiki/Win32.IO)
 * [Libs](https://github.com/charonn0/WinLib/wiki/Win32.Libs)
-* [Utils](https://github.com/charonn0/WinLib/wiki/Win32.
+* [Utils](https://github.com/charonn0/WinLib/wiki/Win32.Utils)
