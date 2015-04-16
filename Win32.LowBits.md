@@ -3,7 +3,7 @@
 ##Method Signatures
 ```vbnet
     Function LowBits(Extends BigInt As Int64) As Integer
-    Sub LowBits(Extends BigInt As Int64, Assigns LowOrder As Integer)
+    Sub LowBits(Extends ByRef BigInt As Int64, Assigns LowOrder As Integer)
 ```
 ##Notes
 Gets and sets the low-order bits of the passed `Int64`.
